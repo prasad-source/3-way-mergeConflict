@@ -1,2 +1,4 @@
 hello
 modified in a2 in master
+a2 modified in feature1
+
